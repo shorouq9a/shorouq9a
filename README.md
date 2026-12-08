@@ -1,10 +1,10 @@
 # Hi, I'm Shorouq 👋
 
-### Computer Science Graduate | Web Development & Data Analysis
+### Computer Science Graduate | Junior Software Developer | Web Development & Data Analysis
 
-I'm a Computer Science and Computer Engineering graduate from Taibah University, interested in building web applications and transforming data into meaningful insights.
+Computer Science and Computer Engineering graduate from Taibah University with practical training in web development and database management.
 
-I enjoy working on practical projects, exploring new technologies, and continuously developing my technical skills.
+I have worked on academic and personal projects involving Python data analysis, SQL databases, and web development. I’m interested in building practical software solutions and continuously strengthening my development skills.
 
 ---
 
@@ -16,7 +16,7 @@ I enjoy working on practical projects, exploring new technologies, and continuou
 * CSS
 * JavaScript
 
-**Data Analysis**
+**Programming & Data Analysis**
 
 * Python
 * SQL
